@@ -1,0 +1,37 @@
+/* Navbar */
+.nav-custom {
+    background-image: linear-gradient(to right, #7970fa 0%, #fee140 100%);
+}
+
+.nav-link:hover {
+    color: orange !important;
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: orange !important;
+    border: none;
+}
+
+/* Service Icons */
+.service-icon {
+    width: 80px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+.footer-section {
+    background: #222;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: orange;
+}
+
+
